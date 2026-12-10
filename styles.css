@@ -349,7 +349,8 @@ a { color: inherit; }
   .reel-card:nth-child(n+3) { display: block; }
   .reel-card:nth-child(5) { display: none; }
   .reel-card:nth-child(even) { transform: translateY(28px); }
-  .steps, .principles, .checks, .form, .bts { grid-template-columns: minmax(0, 1fr); }
+  .steps, .principles, .form, .bts { grid-template-columns: minmax(0, 1fr); }
+  .checks { grid-template-columns: minmax(0, 1fr) !important; }
   .step, .step + .step { padding: 26px 0 8px; border-left: 0; }
   .step + .step { border-top: 1px solid var(--line-dark); }
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -455,7 +456,7 @@ a { color: inherit; }
 .terms div { display: grid; gap: 8px; border-top: 1px solid var(--line-dark); padding-top: 20px; }
 .terms h3 { margin: 0; font-size: 1.1rem; }
 .terms p { margin: 0; color: var(--mute-dark); font-size: 0.96rem; }
-@media (max-width: 960px) { .tiers, .terms { grid-template-columns: minmax(0, 1fr); } .tiers.two { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 960px) { .tiers, .terms, .tiers.two { grid-template-columns: minmax(0, 1fr) !important; } .tier.pop h3 { padding-right: 108px; } }
 
 /* contact phone */
 .contact-line { font-size: 1.15rem; font-weight: 600; user-select: all; }
